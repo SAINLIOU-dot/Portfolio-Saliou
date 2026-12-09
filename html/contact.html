@@ -18,12 +18,12 @@
     <header class="sticky-top border-bottom bg-white">
       <nav
         class="container d-flex align-items-center justify-content-between py-3"
-        aria-label="Navigation principale"
+       
       >
         <a
           class="d-flex align-items-center gap-2 fw-bold fg-1 text-decoration-none"
           href="index.html"
-          aria-label="Retour à l'accueil"
+         
         >
           <img
             class="rounded-circle border object-fit-cover"
@@ -37,14 +37,14 @@
         <ul class="nav gap-1">
           <li class="nav-item">
             <a
-              class="nav-link rounded-3 fw-semibold fg-secondary"
+              class="nav-link rounded-3 fw-semibold fg-2"
               href="index.html"
               >Accueil</a
             >
           </li>
           <li class="nav-item">
             <a
-              class="nav-link rounded-3 fw-semibold fg-secondary"
+              class="nav-link rounded-3 fw-semibold fg-2"
               href="projet.html"
               >Projet</a
             >
@@ -52,7 +52,7 @@
           <li class="nav-item">
             <a
               class="nav-link active rounded-3 bg-muted-primary fw-semibold fg-primary"
-              aria-current="page"
+              
               href="contact.html"
               >Contact</a
             >
@@ -64,7 +64,7 @@
     <main class="container py-5">
       <section
         class="row align-items-start g-4"
-        aria-labelledby="contact-title"
+        
       >
         <div class="col-12 lg:col-5">
           <div
@@ -87,17 +87,7 @@
             action=""
             method="post"
           >
-            <div class="visually-hidden" aria-hidden="true">
-              <label for="website">Ne pas remplir</label>
-              <input
-                class="form-control"
-                type="text"
-                name="website"
-                id="website"
-                tabindex="-1"
-                autocomplete="off"
-              />
-            </div>
+            
             <div class="row g-3">
               <div class="col-12 md:col-6">
                 <label class="form-label fw-semibold" for="nom">Nom</label>
@@ -106,7 +96,7 @@
                   type="text"
                   name="nom"
                   id="nom"
-                  autocomplete="family-name"
+                  class="form-control"
                   required
                 />
               </div>
@@ -119,7 +109,7 @@
                   type="text"
                   name="prenom"
                   id="prenom"
-                  autocomplete="given-name"
+                  class="form-control"
                   required
                 />
               </div>
@@ -132,7 +122,7 @@
                 type="email"
                 name="email"
                 id="email"
-                autocomplete="email"
+                class="form-control"
                 required
               />
             </div>
@@ -148,6 +138,7 @@
                     name="besoin"
                     value="formation"
                     id="besoin-formation"
+                    class="check"
                   />
                   <span>Une formation</span>
                 </label>
@@ -157,6 +148,7 @@
                     name="besoin"
                     value="developpement"
                     id="besoin-developpement"
+                    class="check"
                   />
                   <span>Du développement</span>
                 </label>
@@ -166,8 +158,29 @@
                     name="besoin"
                     value="consulting"
                     id="besoin-consulting"
+                    class="check"
                   />
                   <span>Du consulting</span>
+                </label>
+                <label class="d-flex align-items-center gap-2">
+                  <input
+                    type="checkbox"
+                    name="besoin"
+                    value="consulting"
+                    id="besoin-consulting"
+                    class="check"
+                  />
+                  <span>Creation 3D</span>
+                </label>
+                <label class="d-flex align-items-center gap-2">
+                  <input
+                    type="checkbox"
+                    name="besoin"
+                    value="consulting"
+                    id="besoin-consulting"
+                    class="check"
+                  />
+                  <span>Novel / poesie</span>
                 </label>
               </div>
             </fieldset>
@@ -181,6 +194,7 @@
                     name="categorie"
                     value="etudiant"
                     id="categorie-etudiant"
+                    class="radio"
                   />
                   <span>Étudiant</span>
                 </label>
@@ -190,6 +204,7 @@
                     name="categorie"
                     value="travailleur"
                     id="categorie-travailleur"
+                    class="radio"
                   />
                   <span>Professionnel</span>
                 </label>
@@ -199,6 +214,7 @@
                     name="categorie"
                     value="autre"
                     id="categorie-autre"
+                    class="radio"
                   />
                   <span>Autre</span>
                 </label>
@@ -213,7 +229,7 @@
                 class="form-control"
                 name="message"
                 id="message"
-                rows="5"
+                
                 required
               ></textarea>
             </div>
