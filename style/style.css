@@ -1,0 +1,27 @@
+:root {
+  --navy: #08162f;
+  --blue: #2855d9;
+  --light-blue: #edf3ff;
+  --text: #192238;
+  --muted: #68718a;
+  --white: #ffffff;
+  
+  --bs-primary-bg: var(--blue);
+  --bs-primary-bg-muted: var(--light-blue);
+  --bs-primary-fg: var(--blue);
+  --bs-primary-fg-emphasis: var(--blue);
+  --bs-secondary-fg: var(--muted);
+  --bs-info-fg: var(--light-blue);
+  --bs-info-border: var(--light-blue);
+  
+  
+  --bs-inverse-bg: var(--navy);
+  --bs-inverse-fg: var(--white);
+  --bs-inverse-border: var(--light-blue);
+  --bs-fg-1: var(--navy);
+  --bs-fg-2: var(--muted);
+  --bs-fg-body: var(--text);
+  --bs-bg-body: #f5f7fb;
+  --bs-bg-white: var(--white);
+  --bs-fg-white: var(--white);
+}
