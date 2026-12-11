@@ -17,6 +17,8 @@
   --bs-inverse-fg: var(--white);
   --bs-inverse-border: var(--light-blue);
   --bs-fg-1: var(--navy);
+  --bs-bg-1: var(--navy);
+  
   --bs-fg-2: var(--muted);
   --bs-fg-body: var(--text);
   --bs-bg-body: #f5f7fb;
