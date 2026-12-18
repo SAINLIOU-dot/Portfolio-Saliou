@@ -1,11 +1,14 @@
 :root {
+  color-scheme: light;
   --navy: #08162f;
   --blue: #2855d9;
   --light-blue: #edf3ff;
   --text: #192238;
   --muted: #68718a;
   --white: #ffffff;
-  
+  --backgroundColor: #f5f7fb;
+  --textColor: #192238;
+
   --bs-primary-bg: var(--blue);
   --bs-primary-bg-muted: var(--light-blue);
   --bs-primary-fg: var(--blue);
@@ -18,10 +21,45 @@
   --bs-inverse-border: var(--light-blue);
   --bs-fg-1: var(--navy);
   --bs-bg-1: var(--navy);
-  
   --bs-fg-2: var(--muted);
   --bs-fg-body: var(--text);
   --bs-bg-body: #f5f7fb;
   --bs-bg-white: var(--white);
   --bs-fg-white: var(--white);
+}
+
+body {
+  background-color: var(--backgroundColor);
+  color: var(--textColor);
+}
+
+body.sombre {
+  color-scheme: dark;
+  --backgroundColor: #16233a;
+  --textColor: #f4f8fc;
+  --bs-bg-body: #16233a;
+  --bs-fg-body: #f4f8fc;
+  --bs-bg-white: #1d2d4a;
+  --bs-fg-1: #f4f8fc;
+  --bs-fg-2: #a8b3c7;
+  --bs-secondary-fg: #a8b3c7;
+  --bs-primary-fg: #8ab4ff;
+  --bs-primary-fg-emphasis: #b3ccff;
+  --bs-primary-bg-muted: #1d2d4a;
+  --bs-inverse-bg: #08162f;
+  --bs-inverse-fg: #ffffff;
+  --bs-info-fg: #b3ccff;
+}
+
+body.sombre .card,
+body.sombre header {
+  background-color: #1d2d4a;
+  color: #f4f8fc;
+  border-color: #2c3f63;
+}
+
+body.sombre .form-control {
+  background-color: #16233a;
+  color: #f4f8fc;
+  border-color: #2c3f63;
 }
